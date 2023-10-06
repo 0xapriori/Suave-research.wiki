@@ -14,9 +14,10 @@ I think these similarities highlight the key conceptual overlaps between the two
 
 | Anoma     | SUAVE  |
 |-----------|--------|
-| Partial Solving  |Bundle Merging|
-| partial transaction| Bundle | 
 | Solver| Executor|
+| Partial transaction| Bundle | 
+| Partial Solving  |Bundle Merging|
+
 
 
 As Suave's builder market is an instance of an executor within the executor market, Anoma's partial solving markets are instances of solvers within the solver market.
